@@ -1,103 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Veto — Privacy Policy</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      max-width: 680px;
-      margin: 48px auto;
-      padding: 0 24px 80px;
-      color: #1a1a2e;
-      line-height: 1.7;
-    }
-    h1 { font-size: 28px; font-weight: 700; margin-bottom: 4px; }
-    h2 { font-size: 17px; font-weight: 600; margin-top: 36px; }
-    p, li { font-size: 15px; color: #333; }
-    .updated { color: #888; font-size: 13px; margin-bottom: 36px; }
-    ul { padding-left: 20px; }
-    a { color: #1452FF; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veto — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #0e0e12; }
+    a { color: #9ecbff; }
+  }
+  h1 { font-size: 1.9rem; margin-bottom: 4px; }
+  h2 { font-size: 1.25rem; margin-top: 2em; }
+  .updated { color: #888; font-size: 0.9rem; margin-top: 0; }
+  a { color: #1452ff; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+</style>
 </head>
 <body>
 
-<h1>Privacy Policy</h1>
-<p class="updated">Last updated: May 2026</p>
+<h1>Veto — Privacy Policy</h1>
+<p class="updated">Last updated: 1 June 2026</p>
 
-<p>Veto ("we", "our", or "the app") is a habit-tracking app that helps you block
-distracting apps until your daily habits are complete. This policy explains what data
-we collect, how we use it, and your rights.</p>
+<p>This policy explains what Veto collects, why, and what you can do about it.
+Veto (“we”, “us”) makes a habit app that blocks chosen apps on your phone until
+you finish your daily habits.</p>
 
-<h2>1. Data we collect</h2>
+<p>If anything here is unclear, email us at <a href="mailto:vetohabits@gmail.com">vetohabits@gmail.com</a>.</p>
+
+<h2>Who runs Veto</h2>
+<p>Veto is provided by <strong>Shay Gavan (Veto)</strong>. We are the data
+controller for the information described below.</p>
+
+<h2>What we collect</h2>
+<p><strong>Your account.</strong> When you sign in with email or Google, we store
+your email address and, if you use Google, your display name. This is how your
+habits sync across devices.</p>
+<p><strong>Your habits and progress.</strong> The habits you create, your daily
+completions, your streaks, and your settings (such as reward mode and which apps
+you block).</p>
+<p><strong>Your blocked-apps list.</strong> The package names and labels of the
+apps you choose to block.</p>
+<p><strong>Purchase status.</strong> If you subscribe to Veto Pro, our payments
+provider tells us whether your subscription is active. We never see your card
+details.</p>
+<p><strong>Diagnostics.</strong> If the app crashes, we receive a crash report so
+we can fix the problem. It does not contain your habit content.</p>
+<p>We do not show ads and we do not sell your data.</p>
+
+<h2>The “Usage access” permission</h2>
+<p>Veto uses Android’s Usage Access permission only to detect which app is open
+right now and compare it against your block list, on your device. We do not
+record, store, or send a history of the apps you use.</p>
+
+<h2>The “Appear on top” permission</h2>
+<p>This lets Veto show its lock screen over a blocked app.</p>
+
+<h2>Notifications</h2>
+<p>Veto runs a background service that watches for blocked apps. While that
+service is active, Android shows an ongoing notification so you always know Veto
+is running. We use the notification only to display this status — we do not send
+marketing or send your data through it.</p>
+
+<h2>Photos for AI verification (Pro)</h2>
+<p>If you turn on photo verification for a habit, the photo you take is sent
+securely to our server and then to our AI provider (OpenAI) to check whether it
+matches the habit. We use the result (a pass or fail) to mark the habit done. We
+do not save the photo on our servers after the check, and the AI provider does
+not use API images to train its models. If you would rather not share photos,
+simply leave photo verification off.</p>
+
+<h2>Where your data lives</h2>
+<p>Your account and habit data are stored with Google Firebase (Cloud Firestore,
+Authentication, Crashlytics) and may be processed on Google’s servers.
+Subscription status is handled by RevenueCat and the app store. These providers
+process data on our behalf under their own security and privacy terms.</p>
+
+<h2>How long we keep it</h2>
+<p>We keep your data while your account exists. If you delete your account, we
+remove your habits, completions, blocked-apps list, and settings. Crash reports
+and aggregate diagnostics may be retained for a limited period by our
+providers.</p>
+
+<h2>Deleting your account and data</h2>
+<p>You can delete your account and all associated data at any time from inside
+the app: <strong>Settings → Delete account</strong>. This permanently removes
+your habits, completions, blocked-apps list, and settings. If you cannot access
+the app, email <a href="mailto:vetohabits@gmail.com">vetohabits@gmail.com</a>
+from your account address and we will delete your data for you.</p>
+
+<h2>Your choices and rights</h2>
 <ul>
-  <li><strong>Account data</strong> — your email address when you create an account,
-  or basic profile information (name, email) if you sign in with Google. Passwords are
-  never stored by us; they are managed securely by Firebase Authentication.</li>
-  <li><strong>Habit data</strong> — the habits you create, your daily completion
-  records, and streaks. Stored on your device and, if signed in, synced to
-  Firebase.</li>
-  <li><strong>App blocking list</strong> — the list of apps you choose to block.
-  Stored locally on your device.</li>
-  <li><strong>Subscription status</strong> — whether you have an active Veto Pro
-  subscription. Managed by RevenueCat; we receive only your subscription status,
-  not full payment details.</li>
+  <li>See and change your habits and settings in the app at any time.</li>
+  <li>Turn photo verification off.</li>
+  <li>Ask us to export or delete your data by emailing
+    <a href="mailto:vetohabits@gmail.com">vetohabits@gmail.com</a>.</li>
 </ul>
+<p>If you are in the UK or EU, you have rights under the UK GDPR / GDPR,
+including access, correction, deletion, and the right to complain to the ICO (or
+your local authority).</p>
 
-<h2>2. Accessibility Service</h2>
-<p>Veto uses Android's Accessibility Service <strong>solely</strong> to detect which
-app is currently in the foreground. This allows us to display the lock screen when
-you open a blocked app.</p>
-<p><strong>We never read, record, or transmit any content from other apps.</strong>
-We do not capture keystrokes, text, images, notifications, or any other data from
-apps you use. The Accessibility Service observes only the app package name — nothing
-inside it.</p>
+<h2>Children</h2>
+<p>Veto is not intended for children under 13 (or the minimum age in your
+country). We do not knowingly collect data from children.</p>
 
-<h2>3. Data we do not collect</h2>
-<ul>
-  <li>Location</li>
-  <li>Contacts or call logs</li>
-  <li>Camera or microphone input</li>
-  <li>Browsing history or in-app content of other apps</li>
-  <li>Any data from minors — Veto is not directed at children under 13</li>
-</ul>
+<h2>Changes to this policy</h2>
+<p>If we change this policy, we will update the date above and, for significant
+changes, let you know in the app.</p>
 
-<h2>4. Third-party services</h2>
-<ul>
-  <li><strong>Firebase (Google)</strong> — authentication and cloud data storage.
-  <a href="https://firebase.google.com/support/privacy">Firebase Privacy Policy</a></li>
-  <li><strong>RevenueCat</strong> — subscription and purchase management.
-  <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
-  <li><strong>Google Sign-In</strong> — optional sign-in method.
-  <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-</ul>
-
-<h2>5. How we use your data</h2>
-<ul>
-  <li>To provide app functionality (blocking, habit tracking, streaks)</li>
-  <li>To sync your data across devices when you are signed in</li>
-  <li>To manage your subscription and unlock Pro features</li>
-  <li>We do not sell your data to third parties</li>
-  <li>We do not use your data for advertising</li>
-</ul>
-
-<h2>6. Data retention and deletion</h2>
-<p>You can delete your account and all associated data at any time from
-<strong>Settings → Account → Delete account</strong> within the app. Local data
-(habits, blocked apps) is removed when you uninstall the app.</p>
-
-<h2>7. Security</h2>
-<p>Account credentials are handled by Firebase Authentication. Data in transit is
-encrypted via TLS. We follow industry-standard security practices.</p>
-
-<h2>8. Changes to this policy</h2>
-<p>We may update this policy occasionally. The "Last updated" date at the top will
-reflect any changes. Continued use of the app after changes constitutes
-acceptance.</p>
-
-<h2>9. Contact</h2>
-<p>Questions or data requests: <a href="mailto:vetohabits@gmail.com">vetohabits@gmail.com</a></p>
+<h2>Contact</h2>
+<p>Questions or requests: <a href="mailto:vetohabits@gmail.com">vetohabits@gmail.com</a>.</p>
 
 </body>
 </html>
